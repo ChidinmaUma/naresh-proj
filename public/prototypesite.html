@@ -15,7 +15,7 @@
         }
         .bi-search{
             background-color: #0077B6;
-            color:white;
+            color:black;
             padding: 5px;
             width: 25px;
             height: 25px;
@@ -28,7 +28,7 @@
         .brand-title{
             font-family: Arial;
             font-size: 25px;
-            color:  #334155;
+            color:  black;
         }
         nav{
             display:inline;
@@ -38,11 +38,11 @@
         }
         nav span{
             margin-right: 20px;
-            color:  #334155;
+            color:  black;
         }
         .buy-finder{
             background-color: #0077B6;
-            color: white;
+            color: black;
             font-size: 16px;
             padding: 10px;
             font-weight: bold;
@@ -53,10 +53,12 @@
         }
 
          body{
-             background: #E9F0FF;
+
+             background-color: #334155;
+             font-family: arial;
             box-shadow: 5px 5px 10px #000000, -5px -5px 10px #1a1a1a;
             padding: 20px;
-            color: #0A1A2F;
+            color:#F8FAFC;
         }
 
         .sec0{
@@ -78,8 +80,6 @@
         }
         .img-div{
             margin-top: 20px;
-            
-    
         }
         .cont-img{
          width: 300px;
@@ -94,7 +94,7 @@
             margin-top: 10px;
             font-weight: lighter;
             line-height: 25px;
-            color:  #0A1A2F
+            color:#0A1A2F;
 
         }
     
@@ -104,8 +104,8 @@
             border: none;
             width: 160px;
             height: 40px;
-            box-shadow: 2px 2px 1px white;
-            border-top: 1px solid white;
+            box-shadow: 1px 1px 1px #334155;
+            border-top: 1px solid #334155;
             color:rgb(0, 0, 0 );
             font-weight: bold;
          }
@@ -120,9 +120,6 @@
             background-color: #0077B6 ;
         
         }
-        
-
-
 
         /* for naresh-style sec1 */
         .sec1{
@@ -134,7 +131,6 @@
             font-family: arial;
             font-size: 20px;
             
-
         }
         .card{
             width: 100%;
@@ -153,8 +149,6 @@
             background-color: rgba(255, 255, 255, 1);
             height: 175px;
             margin-top: -15px;
-
-        
     
         }
         .div1{
@@ -186,6 +180,8 @@
             text-align: center;
             border-bottom-left-radius: 10px;
             border-bottom-right-radius: 10px;
+            color: gray;
+            
         
         }
         .right{
@@ -207,7 +203,41 @@
         .bi-star{
             color: grey;
         }
-        
+        footer{
+            font-family: arial;
+            background-color: grey;
+            height: 500px;
+            color: black;
+            font-size: 20px;
+        }
+        .grid-main{
+            display: grid;
+            grid-template-columns: 3fr 3fr 3fr 3fr;
+            padding: 150px;
+        }
+        .headd{
+            padding: 15px;
+            font-size: 25px;
+            font-weight: bold;
+            color:  #0A1A2F;
+            
+        }
+        .boddy{
+            padding: 15px;
+        }
+        .foter{
+            padding: 15px;
+            
+        }
+        .foter li{
+            list-style: none;
+        }
+        .foter a{
+            
+            text-decoration: none;
+
+        }
+    
     </style>
 </head>
 <body>
@@ -331,7 +361,7 @@
             </div>
             <div class="card-body">
                 <div class="div1">
-                    <div class="div1-title">Cyber Security & Ethical Hacking</div>
+                    <div class="div1-title">Cyber Security</div>
                     <div class="div1-span">
                         <span class="bi bi-star"></span>
                         <span class="bi bi-star"></span>
@@ -355,7 +385,27 @@
 
     </section>
     <footer>
-        
+        <div class="grid-main">
+            <div>
+                <div class="headd">NEXADON <br>Where Innovations <br> Begins</div>
+            </div>
+            <div>
+                <div class="headd">Contacts</div>
+                <div class="boddy">No 1445 Drivetown Street Germany</div>
+                <div class="foter"><li>Whatsapp:<a href="+2347050382731"> +2347050382731</a></li>
+                </div>
+            </div>
+            <div>
+                <div class="headd">Services</div>
+                <div class="boddy">Training</div>
+                <div class="foter">Consultations</div>
+            </div>
+            <div>
+                <div class="headd">Follow</div>
+                <div class="boddy">Instagram</div>
+                <div class="foter">facebook</div>
+            </div>
+        </div>
     </footer>
 </body>
 </html>
